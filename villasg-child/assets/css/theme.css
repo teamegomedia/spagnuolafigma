@@ -2964,3 +2964,25 @@ html.vsg-dialog-open{overflow:hidden}
 
 /* CF7 honeypot: off-screen, not display:none (some bots skip hidden fields) */
 .vsg-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden;}
+
+/* ===== Elenco con spunte (stile blocco core/list "vsg-check") ===== */
+.wp-block-list.is-style-vsg-check {
+  list-style: none;
+  padding-left: 0;
+}
+.wp-block-list.is-style-vsg-check > li {
+  position: relative;
+  padding-left: 2rem;
+  margin-block: 0.75rem;
+}
+.wp-block-list.is-style-vsg-check > li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.3em;
+  width: 0.4rem;
+  height: 0.75rem;
+  border: solid var(--wp--preset--color--seablue-1, #005d72);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}

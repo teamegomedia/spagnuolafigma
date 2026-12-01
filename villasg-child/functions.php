@@ -171,6 +171,12 @@ function villasg_child_register_block_styles(): void {
         'name'  => 'vsg-btn-text',
         'label' => __( 'Trasparente', 'villasg-child' ),
     ) );
+
+    // Elenco "cosa è incluso" (call con Lodo del 25/11/2026): spunta al posto del pallino.
+    register_block_style( 'core/list', array(
+        'name'  => 'vsg-check',
+        'label' => __( 'Elenco con spunte', 'villasg-child' ),
+    ) );
 }
 add_action( 'init', 'villasg_child_register_block_styles' );
 
